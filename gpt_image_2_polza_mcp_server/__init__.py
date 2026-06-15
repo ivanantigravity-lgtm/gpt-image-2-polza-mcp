@@ -1,6 +1,6 @@
 """GPT Image 2 Polza MCP Server."""
 
-__version__ = "0.6.1"
+__version__ = "0.6.2"
 __author__ = "ivankhokholkov"
 __description__ = "GPT Image 2 MCP server backed by Polza media and storage APIs"
 

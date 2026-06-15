@@ -1,5 +1,7 @@
 # GPT Image 2 Polza MCP Server
 
+`mcp-name: io.github.ivanantigravity-lgtm/gpt-image-2-polza-mcp-server`
+
 MCP-сервер для генерации и редактирования изображений моделью **GPT Image 2**
 через API-провайдера [Polza](https://polza.ai).
 

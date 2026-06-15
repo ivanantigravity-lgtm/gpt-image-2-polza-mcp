@@ -1,6 +1,6 @@
 [project]
 name = "gpt-image-2-polza-mcp-server"
-version = "0.6.1"
+version = "0.6.2"
 description = "GPT Image 2 generation and editing through the Polza API"
 authors = [
     { name = "Ivan Khokholkov", email = "ivankhokholkov@gmail.com" }

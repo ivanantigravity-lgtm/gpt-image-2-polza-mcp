@@ -653,7 +653,7 @@ wheels = [
 
 [[package]]
 name = "gpt-image-2-polza-mcp-server"
-version = "0.6.1"
+version = "0.6.2"
 source = { editable = "." }
 dependencies = [
     { name = "fastmcp" },
